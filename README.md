@@ -1,4 +1,4 @@
-# Arbitrage-Betting-Tool
+# Arbitrage Betting and Positive EV Bets
 Real-time arbitrage and EV betting scanner for sports betting markets.
 
 ## Overview
